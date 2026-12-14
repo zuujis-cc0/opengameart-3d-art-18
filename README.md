@@ -34,12 +34,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <a href="w008-mace"><img src="previews/w008-mace.png" width="160" alt="[W008] Mace"></a><br><b><a href="w008-mace">[W008] Mace</a></b><br><sub>by Price · <a href="https://opengameart.org/content/w008-mace">source</a></sub> | <a href="winter-forest-low-poly-toon-battle-arena-tower-defense-pack"><img src="previews/winter-forest-low-poly-toon-battle-arena-tower-defense-pack.jpg" width="160" alt="Winter Forest - Low Poly Toon Battle Arena / Tower Defense Pack"></a><br><b><a href="winter-forest-low-poly-toon-battle-arena-tower-defense-pack">Winter Forest - Low Poly Toon Battle Arena / Tower Defense Pack</a></b><br><sub>by BenjaTheMaker · <a href="https://opengameart.org/content/winter-forest-low-poly-toon-battle-arena-tower-defense-pack">source</a></sub> | <a href="wood-crate-3d"><img src="previews/wood-crate-3d.png" width="160" alt="Wood Crate 3D"></a><br><b><a href="wood-crate-3d">Wood Crate 3D</a></b><br><sub>by GGBotNet · <a href="https://opengameart.org/content/wood-crate-3d">source</a></sub> | <a href="wooden-stick"><img src="previews/wooden-stick.png" width="160" alt="Wooden Stick"></a><br><b><a href="wooden-stick">Wooden Stick</a></b><br><sub>by overactiongs · <a href="https://opengameart.org/content/wooden-stick">source</a></sub> |
 | <a href="zeppelin-0"><img src="previews/zeppelin-0.png" width="160" alt="Zeppelin"></a><br><b><a href="zeppelin-0">Zeppelin</a></b><br><sub>by Sketlux · <a href="https://opengameart.org/content/zeppelin-0">source</a></sub> |  |  |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `alien-artifacts-sculptures-high-poly/item01.obj/item01.obj` (238.6 MB), from [Alien Artifacts Sculptures High Poly](https://opengameart.org/content/alien-artifacts-sculptures-high-poly)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
